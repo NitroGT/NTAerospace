@@ -1,0 +1,9 @@
+NTAerospace is an educational design and simulation tool.
+
+Its results are estimates. Motor and propellant data are approximate, and nothing here is certified.
+Do not rely on it to build, fuel or fly real hardware without independent checks and testing.
+Making and firing rocket motors is dangerous and may be restricted by law where you live.
+
+The software is provided as is, without warranty.
+
+Made by NitroGT

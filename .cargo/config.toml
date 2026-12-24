@@ -1,0 +1,3 @@
+# put the C runtime inside the exe so people don't need to install it
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
